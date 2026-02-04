@@ -2,7 +2,7 @@
 members = [
     "common/s2n-*",
     "quic/s2n-*",
-    "dc/s2n-*",
+    "dc/s2n-*", "exp",
 ]
 default-members = [
     "common/s2n-*",
